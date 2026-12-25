@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="112" viewBox="0 0 840 112" role="img" aria-labelledby="title description">
   <title id="title">GitHub stats for @Ruhannn</title>
-  <desc id="description">Total contributions: 3,212. Current streak: 36d. Longest streak: 268d.</desc>
+  <desc id="description">Total contributions: 3,216. Current streak: 36d. Longest streak: 268d.</desc>
   <metadata>Copyright (c) 2010-2012 Patrick Wagesreiter (mail@patrickwagesreiter.at)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -107,12 +107,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </defs>
   <rect width="840" height="112" rx="12" fill="#e6e7ed"/>
   <rect width="840" height="112" rx="12" filter="url(#grain)" opacity=".055"/>
-  <path d="M280 28v56 M560 28v56" stroke="#24292e" opacity=".18"/>
-  <text id="total" class="value" x="140" y="48">3,212</text>
-  <text x="140" y="87">Total contributions</text>
-  <text id="current" class="value" x="420" y="48">36d</text>
-  <path d="M371 60Q413 55 470 57Q435 58 393 62" fill="none" stroke="#fb8c00" stroke-width="2.4" stroke-linecap="round"/>
-  <text x="420" y="87">Current streak</text>
-  <text id="longest" class="value" x="700" y="48">268d</text>
-  <text x="700" y="87">Longest streak</text>
+  <g transform="translate(420 0)">
+    <path d="M-140 28v56 M140 28v56" stroke="#24292e" opacity=".18"/>
+    <text id="total" class="value" x="-280" y="48">3,216</text>
+    <text x="-280" y="87">Total contributions</text>
+    <text id="current" class="value" y="48">36d</text>
+    <path d="M-49 60Q-7 55 50 57Q15 58 -27 62" fill="none" stroke="#fb8c00" stroke-width="2.4" stroke-linecap="round"/>
+    <text y="87">Current streak</text>
+    <text id="longest" class="value" x="280" y="48">268d</text>
+    <text x="280" y="87">Longest streak</text>
+  </g>
 </svg>
