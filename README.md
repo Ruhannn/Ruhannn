@@ -34,12 +34,12 @@
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://skillicons.dev/icons?i=twitter"
+        srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=twitter"
       />
       <img
         alt="twitter logo"
         height="45"
-        src="https://skillicons.dev/icons?i=twitter&theme=light"
+        src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=twitter&theme=light"
       />
     </picture>
 </a>
@@ -47,12 +47,12 @@
  <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=discord"
+      srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=discord"
     />
     <img
       alt="discord logo"
       height="45"
-      src="https://skillicons.dev/icons?i=discord&theme=light"
+      src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=discord&theme=light"
     />
   </picture>
 </a>
@@ -100,312 +100,312 @@
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=html" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=html" />
         <img
           alt="html logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=html&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=html&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=css" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=css" />
         <img
           alt="css logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=css&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=css&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=sass" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=sass" />
         <img
           alt="sass logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=sass&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=sass&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=tailwind" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=tailwind" />
         <img
           alt="tailwind logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=tailwind&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=tailwind&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
           srcset="
-            https://go-skill-icons.vercel.app/api/icons?i=styledcomponents
+            https://skill-icons-cf.cfkami.workers.dev/api/icons?i=styledcomponents
           " />
         <img
           alt="styledcomponents logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=styledcomponents&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=styledcomponents&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=js" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=js" />
         <img
           alt="js logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=js&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=js&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=ts" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=ts" />
         <img
           alt="ts logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=ts&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=py" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=py" />
         <img
           alt="py logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=py&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=c" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=c" />
         <img
           alt="c logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=c&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=c&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=react" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=react" />
         <img
           alt="react logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=react&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=nextjs" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=nextjs" />
         <img
           alt="nextjs logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=nextjs&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=nextjs&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=shadcn" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=shadcn" />
         <img
           alt="shadcn logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=shadcn&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=shadcn&theme=light" />
       </picture>
 <!--       <picture>
         <source
           media="(prefers-color-scheme: dark)"
           srcset="
-            https://go-skill-icons.vercel.app/api/icons?i=framer-motion
+            https://skill-icons-cf.cfkami.workers.dev/api/icons?i=framer-motion
           " />
         <img
           alt="framer-motion logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=framer-motion&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=framer-motion&theme=light" />
       </picture> -->
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=reactquery" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=reactquery" />
         <img
           alt="reactquery logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=reactquery&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=reactquery&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=zustand" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=zustand" />
         <img
           alt="zustand logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=zustand&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=zustand&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=trpc" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=trpc" />
         <img
           alt="trpc logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=trpc&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=trpc&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=nodejs" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=nodejs" />
         <img
           alt="nodejs logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=nodejs&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=express" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=express" />
         <img
           alt="express logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=express&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=express&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=hono" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=hono" />
         <img
           alt="hono logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=hono&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=hono&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=bun" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=bun" />
         <img
           alt="bun logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=bun&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=bun&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=deno" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=deno" />
         <img
           alt="deno logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=deno&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=deno&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=mongodb" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=mongodb" />
         <img
           alt="mongodb logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=mongodb&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=mongodb&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=mongoose" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=mongoose" />
         <img
           alt="mongoose logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=mongoose&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=mongoose&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=postgres" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=postgres" />
         <img
           alt="postgres logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=postgres&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=postgres&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=prisma" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=prisma" />
         <img
           alt="prisma logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=prisma&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=prisma&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=redis" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=redis" />
         <img
           alt="redis logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=redis&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=redis&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=firebase" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=firebase" />
         <img
           alt="firebase logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=firebase&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=firebase&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=clerk" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=clerk" />
         <img
           alt="clerk logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=clerk&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=clerk&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=betterauth" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=betterauth" />
         <img
           alt="betterauth logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=betterauth&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=betterauth&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=vitest" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=vitest" />
         <img
           alt="vitest logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=vitest&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=vitest&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=jest" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=jest" />
         <img
           alt="jest logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=jest&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=jest&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=githubactions" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=githubactions" />
         <img
           alt="githubactions logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=githubactions&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=docker" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=docker" />
         <img
           alt="docker logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=docker&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=puppeteer" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=puppeteer" />
         <img
           alt="puppeteer logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=puppeteer&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=puppeteer&theme=light" />
       </picture>
     </div>
 
@@ -417,119 +417,119 @@
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=linux" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=linux" />
         <img
           alt="linux logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=linux&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=linux&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=ubuntu" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=ubuntu" />
         <img
           alt="ubuntu logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=ubuntu&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=ubuntu&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=redhat" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=redhat" />
         <img
           alt="redhat logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=redhat&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=redhat&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=hyprland" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=hyprland" />
         <img
           alt="hyprland logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=hyprland&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=hyprland&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=bash" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=bash" />
         <img
           alt="bash logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=bash&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=bash&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=vscode" />
         <img
           alt="vscode logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=vscode&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=vscode&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=webstorm" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=webstorm" />
         <img
           alt="webstorm logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=webstorm&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=webstorm&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=figma" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=figma" />
         <img
           alt="figma logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=figma&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=figma&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=vercel" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=vercel" />
         <img
           alt="vercel logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=vercel&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=vercel&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=cloudflare" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=cloudflare" />
         <img
           alt="cloudflare logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=cloudflare&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=cloudflare&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=ngrok" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=ngrok" />
         <img
           alt="ngrok logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=ngrok&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=ngrok&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=notion" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=notion" />
         <img
           alt="notion logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=notion&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=notion&theme=light" />
       </picture>
       <picture>
         <source
           media="(prefers-color-scheme: dark)"
-          srcset="https://go-skill-icons.vercel.app/api/icons?i=codepen" />
+          srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=codepen" />
         <img
           alt="codepen logo"
           height="40"
-          src="https://go-skill-icons.vercel.app/api/icons?i=codepen&theme=light" />
+          src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=codepen&theme=light" />
       </picture>
     </div>
 
