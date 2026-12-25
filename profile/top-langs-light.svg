@@ -115,7 +115,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <g transform="translate(38.00 96)">
       <rect x="3" y="3" width="160.00" height="28" rx="6" fill="#1a1b27" opacity=".22"/>
       <rect class="swatch" width="160.00" height="28" rx="6"/>
-      <text fill="#000000" x="80.00" y="20" font-size="19.00" font-weight="bold">TypeScript 43.08%</text>
+      <text fill="#000000" x="80.00" y="19.5" font-size="17.00">TypeScript 43.08%</text>
     </g>
   </g>
   <g fill="#f1e05a">
@@ -123,7 +123,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <g transform="translate(210.00 96)">
       <rect x="3" y="3" width="160.00" height="28" rx="6" fill="#1a1b27" opacity=".22"/>
       <rect class="swatch" width="160.00" height="28" rx="6"/>
-      <text fill="#000000" x="80.00" y="20" font-size="19.00" font-weight="bold">JavaScript 25.94%</text>
+      <text fill="#000000" x="80.00" y="19.5" font-size="17.00">JavaScript 25.94%</text>
     </g>
   </g>
   <g fill="#e34c26">
@@ -131,7 +131,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <g transform="translate(382.00 96)">
       <rect x="3" y="3" width="112.00" height="28" rx="6" fill="#1a1b27" opacity=".22"/>
       <rect class="swatch" width="112.00" height="28" rx="6"/>
-      <text fill="#000000" x="56.00" y="20" font-size="19.00" font-weight="bold">HTML 13.03%</text>
+      <text fill="#000000" x="56.00" y="19.5" font-size="17.00">HTML 13.03%</text>
     </g>
   </g>
   <g fill="#663399">
@@ -139,7 +139,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <g transform="translate(506.00 96)">
       <rect x="3" y="3" width="104.00" height="28" rx="6" fill="#1a1b27" opacity=".22"/>
       <rect class="swatch" width="104.00" height="28" rx="6"/>
-      <text fill="#ffffff" x="52.00" y="20" font-size="19.00" font-weight="bold">CSS 12.71%</text>
+      <text fill="#ffffff" x="52.00" y="19.5" font-size="17.00">CSS 12.71%</text>
     </g>
   </g>
   <g fill="#000080">
@@ -147,7 +147,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <g transform="translate(622.00 96)">
       <rect x="3" y="3" width="96.00" height="28" rx="6" fill="#1a1b27" opacity=".22"/>
       <rect class="swatch" width="96.00" height="28" rx="6"/>
-      <text fill="#ffffff" x="48.00" y="20" font-size="19.00" font-weight="bold">Lua 5.25%</text>
+      <text fill="#ffffff" x="48.00" y="19.5" font-size="17.00">Lua 5.25%</text>
     </g>
   </g>
 </svg>
