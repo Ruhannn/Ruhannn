@@ -1,86 +1,48 @@
-<div align="center">
-  <!-- header -->
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/header-dark.svg" />
     <img src="profile/header-light.svg" width="100%" alt="Hi, I'm Ruhan! I'm a software engineer." />
   </picture>
-  <!-- cat image -->
-  <br />
-  <br />
+</p>
 
-<img
-    align="right"
-    alt="uwu"
-    width="400"
-    height="300"
-    src="https://raw.githubusercontent.com/JoeyBling/JoeyBling/master/pic/pusheencode.gif" />
+<img align="right" alt="uwu" width="34%" src="https://raw.githubusercontent.com/JoeyBling/JoeyBling/master/pic/pusheencode.gif" />
 
-  <!-- ul -->
-  <div align="left">
-    <ul>
-      <li>🌱 I’m currently learning <strong>SOMETHING</strong></li>
-      <li>💬 Ask me about <strong>Anything</strong></li>
-      <li>📫 How to reach me: <strong>ruhanrouf@proton.me</strong></li>
-      <li>⚡ Fun fact: <strong>:3</strong></li>
-    </ul>
-    <h3>Connect with me:</h3>
+<p>🌱 I’m currently learning <strong>SOMETHING</strong></p>
+<p>💬 Ask me about <strong>Anything</strong></p>
+<p>📫 How to reach me: <strong>ruhanrouf@proton.me</strong></p>
+<p>⚡ Fun fact: <strong>:3</strong></p>
 
-<a href="https://twitter.com/@ruhan_17">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=twitter"
-      />
-      <img
-        alt="twitter logo"
-        height="45"
-        src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=twitter&theme=light"
-      />
-    </picture>
-</a>
-<a href="https://discord.com/users/819191621676695563">
- <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=discord"
-    />
-    <img
-      alt="discord logo"
-      height="45"
-      src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=discord&theme=light"
-    />
+<h3>Connect with me:</h3>
+
+<p>
+  <a href="https://twitter.com/@ruhan_17"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=twitter" />
+    <img alt="twitter logo" height="45" src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=twitter&theme=light" />
+  </picture></a>
+  <a href="https://discord.com/users/819191621676695563"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=discord" />
+    <img alt="discord logo" height="45" src="https://skill-icons-cf.cfkami.workers.dev/api/icons?i=discord&theme=light" />
+  </picture></a>
+  <br clear="all" />
+</p>
+
+<!-- GitHub notebook stats -->
+<p align="center">
+  <picture>
+    <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile/stats-mobile-dark.svg" />
+    <source media="(max-width: 560px)" srcset="profile/stats-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg" />
+    <img src="profile/stats-light.svg" width="100%" alt="GitHub contributions, current streak and longest streak" />
   </picture>
-</a>
-
-  </div>
-
-  <!-- fake space -->
-  <br />
-  <br />
-  <br />
-  <br />
-  <br />
-  <br />
-  <br />
-  <br />
-  <br />
-
-  <!-- GitHub notebook stats -->
-  <div align="center">
-    <p>
-      <picture>
-        <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile/stats-mobile-dark.svg" />
-        <source media="(max-width: 560px)" srcset="profile/stats-mobile-light.svg" />
-        <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg" />
-        <img src="profile/stats-light.svg" width="100%" alt="GitHub contributions, current streak and longest streak" />
-      </picture>
-    </p>
-    <picture>
-      <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile/top-langs-mobile-dark.svg" />
-      <source media="(max-width: 560px)" srcset="profile/top-langs-mobile-light.svg" />
-      <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg" />
-      <img src="profile/top-langs-light.svg" width="100%" alt="Top languages by code size, excluding GLSL" />
-    </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile/top-langs-mobile-dark.svg" />
+    <source media="(max-width: 560px)" srcset="profile/top-langs-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg" />
+    <img src="profile/top-langs-light.svg" width="100%" alt="Top languages by code size, excluding GLSL" />
+  </picture>
+</p>
 
 <!-- tech/skills -->
 <h2 align="center">Technologies that I know</h2>
@@ -397,8 +359,6 @@
       </picture>
     </div>
 
-<br />
-
 <!-- tools -->
 <h2 align="center">Tools I use</h2>
     <div align="center">
@@ -523,6 +483,7 @@
 
 <!-- Current Activities -->
 <h2 align="center">Current Activities</h2>
+<p align="center">
     <a
       href="https://discord.com/users/819191621676695563"
       target="_blank">
@@ -535,9 +496,11 @@
           src="https://lanyard.kyrie25.dev/api/819191621676695563?decoration=false&useDisplayName=true&animatioanDuration=4s&waveColor=24292e&waveSpotifyColor=24292e&borderRadius=30px&bg=e6e7ed&hideBadges=true&idleMessage=;3" />
       </picture>
     </a>
+</p>
 
 <!-- snake -->
-<picture>
+<p align="center">
+    <picture>
       <source
         media="(prefers-color-scheme: dark)"
         srcset="https://raw.githubusercontent.com/ruhannn/ruhannn/output/snake-dark.svg" />
@@ -546,17 +509,20 @@
         srcset="https://raw.githubusercontent.com/ruhannn/ruhannn/output/snake.svg" />
       <img
         alt="github contribution grid snake animation"
+        width="100%"
         src="https://raw.githubusercontent.com/ruhannn/ruhannn/output/snake.svg" />
     </picture>
+</p>
 
 <!-- footer -->
-<picture>
+<p align="center">
+    <picture>
       <source
         media="(prefers-color-scheme: dark)"
         srcset="https://capsule-render.vercel.app/api?type=waving&theme=tokyonight&height=120&section=footer" />
       <img
         alt="Profile footer"
+        width="100%"
         src="https://capsule-render.vercel.app/api?type=waving&color=e6e7ed&height=120&section=footer" />
     </picture>
-  </div>
-</div>
+</p>
