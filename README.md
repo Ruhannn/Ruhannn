@@ -69,11 +69,15 @@
   <div align="center">
     <p>
       <picture>
+        <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile/stats-mobile-dark.svg" />
+        <source media="(max-width: 560px)" srcset="profile/stats-mobile-light.svg" />
         <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg" />
         <img src="profile/stats-light.svg" width="100%" alt="GitHub contributions, current streak and longest streak" />
       </picture>
     </p>
     <picture>
+      <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile/top-langs-mobile-dark.svg" />
+      <source media="(max-width: 560px)" srcset="profile/top-langs-mobile-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg" />
       <img src="profile/top-langs-light.svg" width="100%" alt="Top languages by code size, excluding GLSL" />
     </picture>
