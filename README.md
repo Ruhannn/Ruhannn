@@ -65,10 +65,12 @@
 
   <!-- GitHub notebook stats -->
   <div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg" />
-      <img src="profile/stats-light.svg" width="100%" alt="GitHub contributions, current streak and longest streak" />
-    </picture>
+    <p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg" />
+        <img src="profile/stats-light.svg" width="100%" alt="GitHub contributions, current streak and longest streak" />
+      </picture>
+    </p>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg" />
       <img src="profile/top-langs-light.svg" width="100%" alt="Top languages by code size, excluding GLSL" />
