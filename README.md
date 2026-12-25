@@ -1,19 +1,12 @@
 <div align="center">
   <!-- header -->
   <picture>
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="
-        https://capsule-render.vercel.app/api?type=waving&color=e6e7ed&fontSize=40&height=300&descAlignY=62&animation=fadeIn&text=Hey%20,%20I%27m%20Ruhan&desc=%20I%27m%20a%20fullstack%20developer%20%F0%9F%96%A5%EF%B8%8F
-      " />
-    <img
-      alt="Profile Banner"
-      src="https://capsule-render.vercel.app/api?type=waving&theme=tokyonight&fontSize=40&height=300&descAlignY=62&animation=fadeIn&text=Hey%20,%20I%27m%20Ruhan&desc=%20I%27m%20a%20fullstack%20developer%20%F0%9F%96%A5%EF%B8%8F" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile/header-dark.svg" />
+    <img src="profile/header-light.svg" width="100%" alt="Hi, I'm Ruhan! I'm a software engineer." />
   </picture>
-
   <!-- cat image -->
 
-  <img
+<img
     align="right"
     alt="uwu"
     width="400"
