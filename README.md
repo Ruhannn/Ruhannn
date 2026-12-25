@@ -70,28 +70,15 @@
   <br />
   <br />
 
-  <!-- github streak -->
+  <!-- GitHub notebook stats -->
   <div align="center">
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Ruhannn/Ruhannn/refs/heads/main/profile/streak-dark.svg" />
-  <img
-    src="https://raw.githubusercontent.com/Ruhannn/Ruhannn/refs/heads/main/profile/streak-light.svg"
-    alt="GitHub Streak" />
-</picture>
-
-
-<hr />
-
-<!-- github language -->
-<picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://raw.githubusercontent.com/Ruhannn/Ruhannn/refs/heads/main/profile/top-langs-dark.svg" />
-      <img
-        alt="Top Language"
-        src="https://raw.githubusercontent.com/Ruhannn/Ruhannn/refs/heads/main/profile/top-langs-light.svg" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg" />
+      <img src="profile/stats-light.svg" width="100%" alt="GitHub contributions, current streak and longest streak" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg" />
+      <img src="profile/top-langs-light.svg" width="100%" alt="Top languages by code size, excluding GLSL" />
     </picture>
 
 <!-- tech/skills -->
