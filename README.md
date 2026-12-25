@@ -5,6 +5,8 @@
     <img src="profile/header-light.svg" width="100%" alt="Hi, I'm Ruhan! I'm a software engineer." />
   </picture>
   <!-- cat image -->
+  <br />
+  <br />
 
 <img
     align="right"
